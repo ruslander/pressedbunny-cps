@@ -4,6 +4,9 @@ A collection of Canon Picture Style files (`.PF2`) for in-camera color and
 monochrome rendering. Load them onto the camera and shoot the look straight
 out of the box — no editing step required.
 
+Created by **pressedbunny** and originally shared on the Fred Miranda forum:
+[discussion thread](https://www.fredmiranda.com/forum/topic/1958239/?year=current#lastmessage).
+
 | Color styles | Monochrome styles |
 |:---:|:---:|
 | <img src="preview_color.jpg" width="420"> | <img src="preview_mono.jpg" width="420"> |
@@ -53,6 +56,17 @@ button — the file page itself only shows a binary blob.
 | File | Size | Contents |
 |---|---|---|
 | [`PB Canon Picture Styles Nov26.zip`](PB%20Canon%20Picture%20Styles%20Nov26.zip) | 29K | All picture style files, November 2026 release |
+
+## Why this repo exists
+
+The styles were distributed as forum attachments and file-host links. Those
+links rot — hosts expire files, threads get archived, and attachments go
+missing — so the originals become hard to find over time. This repository is a
+stable mirror with permanent, versioned URLs, so the files stay downloadable
+and the history of any change is visible.
+
+Credit for the styles themselves belongs to **pressedbunny**; this repo only
+hosts them.
 
 ## Notes
 
